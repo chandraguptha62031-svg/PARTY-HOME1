@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Mickey-themed birthday balloon decoration arch in red, black, yellow, and champagne gold">
+  <defs>
+    <!-- Studio Backdrop -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17141d" />
+      <stop offset="55%" stop-color="#221821" />
+      <stop offset="100%" stop-color="#111015" />
+    </linearGradient>
+    <radialGradient id="warmGlow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#d4af65" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#741d32" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#101014" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- 3D Glossy Balloon Gradients -->
+    <radialGradient id="redBalloon" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#ff6b72" />
+      <stop offset="35%" stop-color="#d9222d" />
+      <stop offset="85%" stop-color="#8b0d17" />
+      <stop offset="100%" stop-color="#5a070e" />
+    </radialGradient>
+    <radialGradient id="blackBalloon" cx="34%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#686875" />
+      <stop offset="30%" stop-color="#2b2b33" />
+      <stop offset="82%" stop-color="#111116" />
+      <stop offset="100%" stop-color="#070709" />
+    </radialGradient>
+    <radialGradient id="yellowBalloon" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#fff4a8" />
+      <stop offset="35%" stop-color="#f7c838" />
+      <stop offset="85%" stop-color="#c48a10" />
+      <stop offset="100%" stop-color="#8b5e06" />
+    </radialGradient>
+    <radialGradient id="goldBalloon" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#fff3d1" />
+      <stop offset="38%" stop-color="#e3be72" />
+      <stop offset="85%" stop-color="#a87f35" />
+      <stop offset="100%" stop-color="#6e4f1b" />
+    </radialGradient>
+    <radialGradient id="ivoryBalloon" cx="35%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="45%" stop-color="#f6ecdc" />
+      <stop offset="90%" stop-color="#d8c6ae" />
+      <stop offset="100%" stop-color="#b9a388" />
+    </radialGradient>
+
+    <!-- Pedestal & Backdrop Arch -->
+    <linearGradient id="archPanel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff9f0" />
+      <stop offset="100%" stop-color="#ede0cc" />
+    </linearGradient>
+    <linearGradient id="plinthGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9b732d" />
+      <stop offset="35%" stop-color="#e8cc8c" />
+      <stop offset="68%" stop-color="#d4af65" />
+      <stop offset="100%" stop-color="#8c6623" />
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="900" fill="url(#bgGrad)" />
+  <rect width="1200" height="900" fill="url(#warmGlow)" />
+
+  <!-- Subtle Fairy-Light Curtain Dots -->
+  <g fill="#f5dba0" opacity="0.45">
+    <circle cx="140" cy="120" r="3" /><circle cx="140" cy="210" r="2.5" /><circle cx="140" cy="310" r="3" />
+    <circle cx="240" cy="95" r="2.5" /><circle cx="240" cy="185" r="3.2" /><circle cx="240" cy="285" r="2" />
+    <circle cx="960" cy="95" r="3" /><circle cx="960" cy="190" r="2.5" /><circle cx="960" cy="295" r="3" />
+    <circle cx="1060" cy="130" r="2.5" /><circle cx="1060" cy="225" r="3" /><circle cx="1060" cy="330" r="2" />
+  </g>
+
+  <!-- Floor Reflection -->
+  <ellipse cx="600" cy="790" rx="450" ry="60" fill="#0b0a0e" opacity="0.85" />
+  <ellipse cx="600" cy="775" rx="340" ry="26" fill="#d4af65" opacity="0.1" />
+
+  <!-- Ivory & Gold Framed Arch Backdrop -->
+  <g filter="url(#softShadow)">
+    <path d="M350 770 V340 A250 250 0 0 1 850 340 V770 Z" fill="url(#archPanel)" stroke="#d4af65" stroke-width="8" />
+    <path d="M372 770 V345 A228 228 0 0 1 828 345 V770" fill="none" stroke="#c98f82" stroke-width="2" opacity="0.55" />
+  </g>
+
+  <!-- Subtle Mickey Silhouette Motif inside Backdrop -->
+  <g transform="translate(600,360)" opacity="0.16" fill="#101014">
+    <circle cx="0" cy="24" r="76" />
+    <circle cx="-68" cy="-48" r="46" />
+    <circle cx="68" cy="-48" r="46" />
+  </g>
+
+  <!-- Cake Pedestal Plinth -->
+  <g filter="url(#softShadow)">
+    <rect x="520" y="590" width="160" height="190" rx="8" fill="url(#plinthGold)" />
+    <rect x="510" y="580" width="180" height="16" rx="6" fill="#fff9f0" />
+    <!-- Festive Mini Tiered Cake -->
+    <rect x="548" y="528" width="104" height="52" rx="8" fill="#d9222d" />
+    <rect x="562" y="486" width="76" height="44" rx="8" fill="#18181f" />
+    <rect x="548" y="544" width="104" height="10" fill="#f7c838" />
+    <circle cx="600" cy="466" r="14" fill="#18181f" />
+    <circle cx="585" cy="451" r="9" fill="#18181f" />
+    <circle cx="615" cy="451" r="9" fill="#18181f" />
+  </g>
+
+  <!-- Organic Mickey-Themed Balloon Garland Arch -->
+  <g filter="url(#softShadow)">
+    <!-- Left Column Base -->
+    <circle cx="315" cy="720" r="56" fill="url(#blackBalloon)" />
+    <circle cx="378" cy="738" r="46" fill="url(#redBalloon)" />
+    <circle cx="290" cy="640" r="50" fill="url(#redBalloon)" />
+    <circle cx="355" cy="656" r="42" fill="url(#goldBalloon)" />
+    <circle cx="312" cy="560" r="58" fill="url(#blackBalloon)" />
+    <circle cx="376" cy="584" r="38" fill="url(#yellowBalloon)" />
+    <circle cx="295" cy="476" r="48" fill="url(#redBalloon)" />
+    <circle cx="358" cy="492" r="44" fill="url(#ivoryBalloon)" />
+    <circle cx="318" cy="400" r="56" fill="url(#goldBalloon)" />
+    <circle cx="378" cy="414" r="40" fill="url(#blackBalloon)" />
+
+    <!-- Upper Left Curve -->
+    <circle cx="348" cy="316" r="54" fill="url(#redBalloon)" />
+    <circle cx="406" cy="340" r="38" fill="url(#yellowBalloon)" />
+    <circle cx="390" cy="242" r="52" fill="url(#blackBalloon)" />
+    <circle cx="450" cy="272" r="44" fill="url(#goldBalloon)" />
+    <circle cx="445" cy="182" r="50" fill="url(#redBalloon)" />
+    <circle cx="505" cy="208" r="40" fill="url(#ivoryBalloon)" />
+
+    <!-- Center Crown Mickey Balloon Cluster -->
+    <circle cx="535" cy="140" r="46" fill="url(#yellowBalloon)" />
+    <circle cx="665" cy="142" r="46" fill="url(#redBalloon)" />
+    <!-- Signature Mickey Balloon Centerpiece -->
+    <circle cx="546" cy="108" r="44" fill="url(#blackBalloon)" />
+    <circle cx="654" cy="108" r="44" fill="url(#blackBalloon)" />
+    <circle cx="600" cy="176" r="68" fill="url(#blackBalloon)" />
+    <ellipse cx="574" cy="144" rx="18" ry="11" transform="rotate(-28 574 144)" fill="#ffffff" opacity="0.28" />
+
+    <!-- Upper Right Curve -->
+    <circle cx="718" cy="196" r="48" fill="url(#goldBalloon)" />
+    <circle cx="772" cy="172" r="42" fill="url(#yellowBalloon)" />
+    <circle cx="788" cy="246" r="56" fill="url(#redBalloon)" />
+    <circle cx="842" cy="228" r="38" fill="url(#ivoryBalloon)" />
+    <circle cx="838" cy="322" r="54" fill="url(#blackBalloon)" />
+    <circle cx="888" cy="306" r="40" fill="url(#goldBalloon)" />
+
+    <!-- Right Column -->
+    <circle cx="866" cy="402" r="52" fill="url(#redBalloon)" />
+    <circle cx="820" cy="422" r="36" fill="url(#yellowBalloon)" />
+    <circle cx="888" cy="488" r="56" fill="url(#goldBalloon)" />
+    <circle cx="832" cy="508" r="42" fill="url(#blackBalloon)" />
+    <circle cx="876" cy="580" r="48" fill="url(#ivoryBalloon)" />
+    <circle cx="898" cy="656" r="54" fill="url(#redBalloon)" />
+    <circle cx="838" cy="672" r="40" fill="url(#goldBalloon)" />
+    <circle cx="882" cy="738" r="52" fill="url(#blackBalloon)" />
+    <circle cx="822" cy="746" r="40" fill="url(#yellowBalloon)" />
+  </g>
+
+  <!-- Secondary Mickey-Ear Balloon Accent on Left Stand -->
+  <g transform="translate(248,510)" filter="url(#softShadow)">
+    <circle cx="-30" cy="-34" r="24" fill="url(#redBalloon)" />
+    <circle cx="30" cy="-34" r="24" fill="url(#redBalloon)" />
+    <circle cx="0" cy="6" r="40" fill="url(#redBalloon)" />
+  </g>
+
+  <!-- Gold Star & Confetti Sparkles -->
+  <g fill="#e8cc8c">
+    <path d="M235 230 L241 245 L256 251 L241 257 L235 272 L229 257 L214 251 L229 245 Z" opacity="0.85" />
+    <path d="M975 245 L980 257 L992 262 L980 267 L975 279 L970 267 L958 262 L970 257 Z" opacity="0.85" />
+    <circle cx="482" cy="94" r="5" opacity="0.7" />
+    <circle cx="716" cy="96" r="4" opacity="0.7" />
+    <circle cx="206" cy="360" r="4.5" opacity="0.6" />
+    <circle cx="994" cy="410" r="5" opacity="0.6" />
+  </g>
+</svg>
